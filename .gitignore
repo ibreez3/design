@@ -1,0 +1,29 @@
+# Binary
+design-server
+server/bin/
+
+# Frontend
+web/dist/
+web/node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime
+.server.pid
+server.log
+uploads/*
+!uploads/.gitkeep
+
+# Config (contains API keys)
+server/configs/config.yaml
+
+# Go
+server/vendor/
